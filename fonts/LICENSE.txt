@@ -1,0 +1,2 @@
+Inter: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter), SIL Open Font License 1.1 (https://openfontlicense.org).
+TeX Gyre Pagella (GUST e-foundry): distributed unmodified under the GUST Font License, see GUST-FONT-LICENSE.txt.

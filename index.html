@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LSO 2027 | Large Scale Optimization Summer School, IIM Bangalore and IISc Bangalore</title>
+  <meta name="description" content="LSO 2027, the Large Scale Optimization Summer School, 12–18 April 2027 in Bengaluru, hosted jointly by IIM Bangalore and IISc Bangalore.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LSO 2027: Large Scale Optimization Summer School">
+  <meta property="og:description" content="12–18 April 2027, Bengaluru. Hosted jointly by IIM Bangalore and IISc Bangalore.">
+  <meta property="og:image" content="images/photos/social-preview.jpg">
+  <meta name="theme-color" content="#1d2430">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/logos/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/logos/favicon-180.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Side rail (desktop) / top bar (phones) -->
+  <header class="rail" id="top">
+    <a class="rail__brand" href="#top">
+      <img class="rail__logo" src="images/logos/lso-logo.png" alt="LSO 2027 home" width="1200" height="442">
+    </a>
+    <div class="rail__when">
+      <p class="rail__dates" data-slot="rail-dates">12–18 April 2027</p>
+      <p class="rail__city" data-slot="rail-city">Bengaluru</p>
+    </div>
+    <button class="rail__menu" type="button" aria-expanded="false" aria-controls="rail-nav">Menu</button>
+    <div class="rail__panel" id="rail-nav">
+      <nav aria-label="Main">
+        <ul class="rail__nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#speakers">Speakers</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#preparatory-courses">Preparatory courses</a></li>
+          <li><a href="#registration">Registration</a></li>
+          <li><a href="#venue">Venue</a></li>
+          <li><a href="#accommodation">Accommodation</a></li>
+          <li><a href="#organizers">Organizers</a></li>
+          <li><a href="#sponsors">Sponsors</a></li>
+        </ul>
+      </nav>
+      <div class="rail__cta" data-slot="rail-cta"></div>
+      <div class="rail__hosts" data-slot="rail-hosts"></div>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__pair">
+        <figure class="duo duo--iimb">
+          <img src="images/photos/iimb-3.jpg" alt="A long pergola-covered walkway lined with stone columns and plants at IIM Bangalore">
+          <figcaption data-slot="cap-iimb">Indian Institute of Management Bangalore</figcaption>
+        </figure>
+        <figure class="duo duo--iisc">
+          <img src="images/photos/iisc-main-building-wide.jpg" alt="The Main Building at IISc Bangalore under a flowering gulmohar tree">
+          <figcaption data-slot="cap-iisc">Indian Institute of Science</figcaption>
+        </figure>
+      </div>
+      <div class="hero__plate">
+        <img src="images/logos/lso-logo.png" alt="LSO logo" width="1200" height="442">
+      </div>
+      <div class="hero__text">
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__series" data-slot="series">Large Scale Optimization</span>
+          <span data-slot="event-type">Summer School</span>
+        </h1>
+        <p class="hero__meta" data-slot="hero-meta">12–18 April 2027, Bengaluru</p>
+        <p class="hero__status" data-slot="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 class="section__title" id="about-title">About</h2>
+      <p class="lede" data-slot="summary"></p>
+      <div class="about-body">
+        <div class="prose" data-slot="about"></div>
+        <img class="about-art" src="images/valid-inequality.svg" alt="" width="539" height="548" decoding="async">
+      </div>
+      <dl class="facts" data-slot="facts"></dl>
+    </section>
+
+    <section class="section" id="speakers" aria-labelledby="speakers-title">
+      <h2 class="section__title" id="speakers-title">Speakers</h2>
+      <p class="tba">To be announced.</p>
+      <!-- The speaker cards are switched off for now. To show them again, delete the
+           "To be announced." line above and the two comment lines around this block.
+      <p class="section__intro" data-slot="speakers-intro"></p>
+      <ul class="speakers" data-slot="speakers"></ul>
+      -->
+    </section>
+
+    <section class="section section--wide" id="program" aria-labelledby="program-title">
+      <h2 class="section__title" id="program-title">Program</h2>
+      <p class="section__intro" data-slot="program-intro"></p>
+      <div data-slot="program"></div>
+    </section>
+
+    <section class="section" id="preparatory-courses" aria-labelledby="prep-title">
+      <h2 class="section__title" id="prep-title">Online Preparatory Courses</h2>
+      <p class="section__intro" data-slot="prep-intro"></p>
+      <ol class="prep" data-slot="prep-courses"></ol>
+    </section>
+
+    <section class="section" id="registration" aria-labelledby="registration-title">
+      <h2 class="section__title" id="registration-title">Registration</h2>
+      <p class="section__intro" data-slot="registration-intro"></p>
+      <div class="registration" data-slot="registration"></div>
+    </section>
+
+    <section class="section" id="venue" aria-labelledby="venue-title">
+      <h2 class="section__title" id="venue-title">Venue</h2>
+      <p class="section__intro" data-slot="venue-intro"></p>
+      <div class="campuses" data-slot="campuses"></div>
+      <div data-slot="travel"></div>
+    </section>
+
+    <section class="section" id="accommodation" aria-labelledby="accommodation-title">
+      <h2 class="section__title" id="accommodation-title">Accommodation</h2>
+      <div class="accommodation" data-slot="accommodation"></div>
+    </section>
+
+    <section class="section" id="organizers" aria-labelledby="organizers-title">
+      <h2 class="section__title" id="organizers-title">Organizers</h2>
+      <div class="org-rows" data-slot="organizers"></div>
+    </section>
+
+    <section class="section" id="sponsors" aria-labelledby="sponsors-title">
+      <h2 class="section__title" id="sponsors-title">Sponsors</h2>
+      <div data-slot="sponsors"></div>
+    </section>
+
+    <footer class="footer" data-slot="footer"></footer>
+  </main>
+
+  <!-- Content (edit these) -->
+  <script src="data/site.js"></script>
+  <script src="data/speakers.js"></script>
+  <script src="data/schedule.js"></script>
+  <!-- Code (no need to edit) -->
+  <script src="js/lso-core.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
