@@ -110,7 +110,7 @@ window.LSO_SITE = {
 
   /* ---- Venue -------------------------------------------------------------- */
   venue: {
-    intro: "Sessions are held at both host campuses. The program shows the campus for each day.",
+    intro: "",
     campuses: [
       {
         name:    "IIM Bangalore",
