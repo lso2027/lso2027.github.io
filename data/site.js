@@ -85,14 +85,14 @@ window.LSO_SITE = {
 
   /* ---- Registration ------------------------------------------------------ */
   registration: {
-    status: "soon",          // "soon" (not open yet), "open" or "closed"
-    url:    "",              // link to the application or registration form
+    status: "open",          // "soon" (not open yet), "open" or "closed"
+    url:    "https://forms.gle/GDtmLHHdcZG5646fA",   // link to the application or registration form
     buttonText: {
       soon:   "Registration opens soon",
       open:   "Apply now",
       closed: "Registration closed"
     },
-    intro: "Places are limited, so priority will be given to first-time LSO attendees and to participants who will benefit directly from the school in their current work.",
+    intro: "Interested candidates can apply by filling out the [application form](https://forms.gle/GDtmLHHdcZG5646fA). Places are limited, so priority will be given to first-time LSO attendees and to participants who will benefit directly from the school in their current work.",
     keyDates: [
       { label: "Applications open",  date: "1 January 2027" },
       { label: "Applications close", date: "15 February 2027" },
@@ -140,7 +140,7 @@ window.LSO_SITE = {
      Replace the text when details are known. Add options as
      { name: "IISc Guest House", details: "Shared rooms, Rs 500 per night", link: "https://..." } */
   accommodation: {
-    intro: "To be announced.",
+    intro: "Campus accommodation options will be available for an additional fee.",
     options: []
   },
 

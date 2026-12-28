@@ -6,6 +6,12 @@
   function slot(name) { return document.querySelector('[data-slot="' + name + '"]'); }
   function fill(name, html) { var el = slot(name); if (el) el.innerHTML = html; return el; }
   function lower(s) { return String(s || '').toLowerCase(); }
+  // Text that may contain links written as [words](https://...)
+  function rich(s) {
+    return esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, function (m, words, url) {
+      return '<a href="' + url + '" target="_blank" rel="noopener">' + words + '</a>';
+    });
+  }
   function toMin(hm) { var m = /^(\d{1,2})[:.](\d{2})/.exec(hm || ''); return m ? (+m[1]) * 60 + (+m[2]) : 9999; }
   function contactLink() {
     var c = S.contact || {};
@@ -206,7 +212,7 @@
   /* ---------- Registration ---------- */
   function renderRegistration() {
     var r = L.registration(), R = r.data || {};
-    fill('registration-intro', esc(R.intro || ''));
+    fill('registration-intro', rich(R.intro || ''));
     var dates = (R.keyDates || []).map(function (k) { return '<li><span>' + esc(k.label) + '</span><span>' + esc(k.date) + '</span></li>'; }).join('');
     var fees = (R.fees || []).map(function (f) { return '<tr><th scope="row">' + esc(f.category) + '</th><td>' + esc(f.amount) + '</td></tr>'; }).join('');
     var inc = (R.includes || []).length ? '<ul class="reg-includes">' + R.includes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '';
@@ -247,7 +253,7 @@
       return '<li class="stay"><strong class="stay__name">' + (o.link ? '<a href="' + esc(o.link) + '" target="_blank" rel="noopener">' + esc(o.name) + '</a>' : esc(o.name)) +
         '</strong>' + (o.details ? '<span class="stay__details">' + esc(o.details) + '</span>' : '') + '</li>';
     }).join('');
-    fill('accommodation', '<p class="accommodation__intro">' + esc(A.intro || 'To be announced.') + '</p>' + (opts ? '<ul class="stays">' + opts + '</ul>' : ''));
+    fill('accommodation', '<p class="accommodation__intro">' + rich(A.intro || 'To be announced.') + '</p>' + (opts ? '<ul class="stays">' + opts + '</ul>' : ''));
   }
 
   /* ---------- Organizers: one row per institute ---------- */
