@@ -46,8 +46,8 @@ button { font: inherit; color: inherit; }
 /* ---------- Buttons ---------- */
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; border-radius: 3px; font-family: var(--sans);
   font-weight: 700; font-size: 15px; text-decoration: none; border: 1px solid transparent; cursor: pointer; text-align: center; line-height: 1.25; }
-.button--red { background: var(--red); color: #fff; }
-.button--red:hover { background: var(--red-deep); color: #fff; }
+.button--red { background: linear-gradient(90deg, var(--red), var(--blue)); color: #fff; }   /* IIM red to IISc blue */
+.button--red:hover { background: linear-gradient(90deg, var(--red-deep), var(--blue-deep)); color: #fff; }
 .button--line { background: #fff; color: var(--ink); border-color: var(--ink); }
 .button--line:hover { background: var(--ink); color: #fff; }
 .button.is-disabled { background: var(--stone); color: var(--ink-2); border-color: var(--rule); cursor: default; font-weight: 400; }
